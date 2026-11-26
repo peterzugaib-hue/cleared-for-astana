@@ -81,6 +81,8 @@ ul.check svg{width:20px;height:20px;margin-top:3px;stroke:var(--brown);fill:none
 
 .bonus .tag{font-size:12px;letter-spacing:.2em;font-weight:700;color:var(--gold);text-transform:uppercase;margin-bottom:10px}
 
+.packs{display:grid;gap:22px;margin-top:26px}
+.offer .eyebrow{color:var(--gold)}
 .offer{background:var(--navy-deep);color:#fff;border:2px solid var(--gold);border-radius:4px;padding:36px;display:grid;gap:30px;
   grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));align-items:start}
 .price{font-family:var(--display);font-size:clamp(64px,12vw,96px);line-height:.95;color:var(--gold)}
@@ -111,7 +113,7 @@ footer p{max-width:80ch}
     <a class="mark" href="#topo">IN<span class="gold">.</span>CO<small>INGLÊS ICAO</small></a>
     <div class="links">
       <a href="#processo">O processo</a>
-      <a href="#encontros">Os 10 encontros</a>
+      <a href="#encontros">A trilha</a>
       <a href="#bonus">Bônus</a>
       <a href="#investimento">Investimento</a>
     </div>
@@ -123,16 +125,16 @@ footer p{max-width:80ch}
   <div class="wrap">
     <div class="eyebrow">Treinamento individual ao vivo · Inglês para a seleção de pilotos da Air Astana</div>
     <h1>Cleared for Astana.<br><span class="gold">Chegue na banca pronto.</span></h1>
-    <p class="sub">Dez encontros de uma hora, só você e o mentor, no formato dos dois dias de seleção: entrevista técnica, comunicação no simulador, debrief das suas decisões e entrevista final. Tudo em inglês, com feedback imediato e um plano de voo que cabe na sua escala.</p>
+    <p class="sub">Sessões individuais de 45 minutos, em pacotes de 5 ou 10, só você e o mentor, no formato dos dois dias de seleção: entrevista técnica, comunicação no simulador, debrief das suas decisões e entrevista final. Tudo em inglês, com feedback imediato e um plano de voo que cabe na sua escala.</p>
     <div class="cta-row">
       <a class="btn btn-gold" href="#investimento">Quero minha vaga</a>
-      <a class="btn btn-line" href="#encontros">Ver os 10 encontros</a>
+      <a class="btn btn-line" href="#encontros">Ver a trilha</a>
     </div>
     <div class="stats">
       <div><b>18 anos</b><span>preparando pilotos em inglês de aviação</span></div>
       <div><b>4.500+</b><span>alunos já treinados</span></div>
       <div><b>87%</b><span>de aprovação nos treinamentos ICAO</span></div>
-      <div><b>10 × 1h</b><span>encontros individuais ao vivo</span></div>
+      <div><b>45 min</b><span>por sessão individual ao vivo</span></div>
     </div>
   </div>
 </header>
@@ -170,8 +172,8 @@ footer p{max-width:80ch}
 <section class="white" id="encontros">
   <div class="wrap">
     <div class="eyebrow">A trilha</div>
-    <h2>Os 10 encontros</h2>
-    <p>Cada encontro tem uma hora, é individual e termina com feedback na hora e a tarefa do próximo. A ordem segue os dois dias da seleção.</p>
+    <h2>A trilha das sessões</h2>
+    <p>Cada sessão tem 45 minutos, é individual e termina com feedback na hora e a tarefa da próxima. A trilha abaixo é a do pacote de 10 sessões e segue os dois dias da seleção. No pacote de 5, os temas são combinados com o mentor a partir da data e do seu caso.</p>
     <div class="steps">
       <div class="step"><div class="n">01</div><div><h3>Briefing room</h3><p>Diagnóstico do seu inglês nos seis descritores ICAO, mapa dos dois dias de seleção e o seu <em>plano de voo</em> até a data.</p></div></div>
       <div class="step"><div class="n">02</div><div><h3>“Why Air Astana?”</h3><p>A resposta que mostra que você fez a lição de casa: frota, o 787-9 que está chegando, a nova gestão, a expansão de rotas. Com os seus motivos, do seu jeito.</p></div></div>
@@ -192,9 +194,9 @@ footer p{max-width:80ch}
     <div class="eyebrow">Como funciona</div>
     <h2>Montado de trás pra frente, a partir da sua data</h2>
     <div class="grid">
-      <div class="card"><h3>Calendário pela sua seleção</h3><p>Você me diz a data. A gente distribui os dez encontros até lá, em geral três por semana, encaixados na sua escala.</p></div>
-      <div class="card"><h3>Ao vivo e individual</h3><p>Online, uma hora por encontro, só você e o mentor. Sem turma, sem conteúdo que não é pro seu caso.</p></div>
-      <div class="card"><h3>Feedback imediato</h3><p>Correção na hora, com a frase modelo. Você sai de cada encontro sabendo o que ajustar e o que treinar até o próximo.</p></div>
+      <div class="card"><h3>Calendário pela sua seleção</h3><p>Você me diz a data. A gente distribui as sessões até lá, em geral três por semana, encaixados na sua escala.</p></div>
+      <div class="card"><h3>Ao vivo e individual</h3><p>Online, 45 minutos por sessão, só você e o mentor. Sem turma, sem conteúdo que não é pro seu caso.</p></div>
+      <div class="card"><h3>Feedback imediato</h3><p>Correção na hora, com a frase modelo. Você sai de cada sessão sabendo o que ajustar e o que treinar até a próxima.</p></div>
       <div class="card"><h3>Duas trilhas</h3><p>Type-rated A320, com entrevista técnica da aeronave, ou non-type-rated, com ATPL geral e dinâmica de grupo.</p></div>
     </div>
   </div>
@@ -229,32 +231,56 @@ footer p{max-width:80ch}
 <section id="investimento">
   <div class="wrap">
     <div class="eyebrow">Investimento</div>
-    <h2>Sua vaga no Cleared for Astana</h2>
-    <div class="offer">
-      <div>
-        <ul class="check" style="margin-top:0">
-          <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>10 encontros individuais ao vivo, de 1h cada</span></li>
-          <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Calendário montado pela data da sua seleção</span></li>
-          <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Feedback imediato em cada encontro</span></li>
-          <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Bônus 1: agente de IA de entrevista</span></li>
-          <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Bônus 2: Dossiê Air Astana 2026</span></li>
-          <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Bônus 3: plano de voo personalizado</span></li>
-        </ul>
+    <h2>Escolha o seu pacote</h2>
+    <p>Os dois pacotes têm sessões individuais ao vivo de 45 minutos, calendário montado pela data da sua seleção e feedback imediato em cada sessão. Atendimento individual: as vagas dependem dos horários livres na agenda do mentor até a data da sua seleção.</p>
+    <div class="packs">
+      <div class="offer">
+        <div>
+          <div class="eyebrow">Pacote essencial</div>
+          <h3 style="font-size:40px">5 sessões</h3>
+          <ul class="check">
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>5 sessões individuais ao vivo, de 45 minutos</span></li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Calendário montado pela data da sua seleção</span></li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Feedback imediato em cada sessão</span></li>
+          </ul>
+        </div>
+        <div>
+          <div class="price">R$ 500 <small>de entrada no Pix</small></div>
+          <p class="inst">+ 6x de R$ 251,91 no cartão</p>
+          <p class="fine" style="color:#fff">Total de R$ 2.011,46 com a entrada e as 6 parcelas.</p>
+          <div class="paystep"><b>Passo 1 · Entrada de R$ 500 no Pix</b>
+            <span>Chave Pix (telefone): <strong>(51) 98208-9533</strong></span>
+            <button class="btn btn-gold copypix" type="button">Copiar chave Pix</button></div>
+          <div class="paystep"><b>Passo 2 · Restante no cartão em 6x</b>
+            <a class="btn btn-line" href="https://wa.me/5551982089533?text=Quero%20o%20pacote%20de%205%20sess%C3%B5es%20do%20Cleared%20for%20Astana.%20Minha%20sele%C3%A7%C3%A3o%20%C3%A9%20em%3A">Pedir o link do cartão no WhatsApp</a></div>
+        </div>
       </div>
-      <div>
-        <div class="price">R$ 500 <small>de entrada no Pix</small></div>
-        <p class="inst">+ 6x de R$ 484,44 no cartão</p>
-        <p class="fine" style="color:#fff">Prefere quitar antes? Você escolhe em quantas parcelas, de 1 a 6.</p>
-        <p class="fine" style="color:#fff">Menos de R$ 500 por mês por dez horas ao vivo com o mentor, mais os três bônus.</p>
-        <p class="fine">Atendimento individual: as vagas dependem dos horários livres na agenda do mentor até a data da sua seleção.</p>
-        <div class="paystep"><b>Passo 1 · Entrada de R$ 500 no Pix</b>
-          <span>Chave Pix (telefone): <strong id="pixkey">(51) 98208-9533</strong></span>
-          <button class="btn btn-gold" id="copypix" type="button">Copiar chave Pix</button></div>
-        <div class="paystep"><b>Passo 2 · Restante no cartão em até 6x</b>
-          <a class="btn btn-line" href="https://link.infinitepay.io/ingles-icao/VC1D-dycVBIugIK-2500,00">Pagar no cartão</a></div>
-        <p class="fine">A entrada reserva seus horários. Depois de pagar, <a href="https://wa.me/5551982089533?text=Quero%20minha%20vaga%20no%20Cleared%20for%20Astana.%20Minha%20sele%C3%A7%C3%A3o%20%C3%A9%20em%3A" style="color:var(--gold)">mande o comprovante e a data da sua seleção no WhatsApp</a>.</p>
+      <div class="offer">
+        <div>
+          <div class="eyebrow">Pacote completo</div>
+          <h3 style="font-size:40px">10 sessões</h3>
+          <ul class="check">
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>10 sessões individuais ao vivo, de 45 minutos</span></li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Calendário montado pela data da sua seleção</span></li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Feedback imediato em cada sessão</span></li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Bônus 1: agente de IA de entrevista</span></li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Bônus 2: Dossiê Air Astana 2026</span></li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Bônus 3: plano de voo personalizado</span></li>
+          </ul>
+        </div>
+        <div>
+          <div class="price">R$ 500 <small>de entrada no Pix</small></div>
+          <p class="inst">+ 6x de R$ 484,44 no cartão</p>
+          <p class="fine" style="color:#fff">Total de R$ 3.406,64 com a entrada e as 6 parcelas. Prefere quitar antes? Você escolhe menos parcelas no link.</p>
+          <div class="paystep"><b>Passo 1 · Entrada de R$ 500 no Pix</b>
+            <span>Chave Pix (telefone): <strong>(51) 98208-9533</strong></span>
+            <button class="btn btn-gold copypix" type="button">Copiar chave Pix</button></div>
+          <div class="paystep"><b>Passo 2 · Restante no cartão em até 6x</b>
+            <a class="btn btn-line" href="https://link.infinitepay.io/ingles-icao/VC1D-dycVBIugIK-2500,00">Pagar no cartão</a></div>
+        </div>
       </div>
     </div>
+    <p class="fine" style="color:var(--ink-muted);margin-top:18px">A entrada reserva seus horários. Depois de pagar, <a href="https://wa.me/5551982089533?text=Quero%20minha%20vaga%20no%20Cleared%20for%20Astana.%20Minha%20sele%C3%A7%C3%A3o%20%C3%A9%20em%3A" style="color:var(--brown);font-weight:700">mande o comprovante e a data da sua seleção no WhatsApp</a>.</p>
   </div>
 </section>
 
@@ -262,19 +288,19 @@ footer p{max-width:80ch}
   <div class="wrap">
     <div class="eyebrow">Perguntas frequentes</div>
     <h2>Antes de fechar</h2>
-    <details><summary>Minha seleção é em três ou quatro semanas. Dá tempo?</summary><p>Dá. Com três encontros por semana, os dez encontros cabem em pouco mais de três semanas, com o ensaio geral nos últimos dias. Quanto antes você começa, mais folga sobra pra treinar entre um encontro e outro.</p></details>
+    <details><summary>Minha seleção é em três ou quatro semanas. Dá tempo?</summary><p>Dá. Com três sessões por semana, o pacote de 10 cabe em pouco mais de três semanas, com o ensaio geral nos últimos dias, e o de 5 em menos de duas. Quanto antes você começa, mais folga sobra pra treinar entre uma sessão e outra.</p></details>
     <details><summary>Eu voo escala. Como ficam os horários?</summary><p>O calendário é combinado com você, semana a semana, em cima da sua escala publicada.</p></details>
-    <details><summary>Já tenho ICAO 4 ou mais. Preciso disso?</summary><p>O ICAO mostra o seu nível. A seleção pede outra coisa: contar histórias, explicar sistemas e defender decisões diante de uma banca que faz follow-up. É uma habilidade treinável, e é o foco dos dez encontros.</p></details>
+    <details><summary>Já tenho ICAO 4 ou mais. Preciso disso?</summary><p>O ICAO mostra o seu nível. A seleção pede outra coisa: contar histórias, explicar sistemas e defender decisões diante de uma banca que faz follow-up. É uma habilidade treinável, e é o foco das sessões.</p></details>
     <details><summary>O treinamento cobre a parte técnica, o COMPASS e o simulador de voo?</summary><p>O foco é o inglês de cada etapa. O conteúdo técnico vem do seu FCOM e QRH; o COMPASS e a mão no simulador pedem preparação própria. Aqui você treina a comunicação que todas essas etapas exigem.</p></details>
     <details><summary>Vocês têm vínculo com a Air Astana? Garantem a aprovação?</summary><p>Não. A INCO é independente e não tem ligação com a companhia. Ninguém pode garantir o resultado de uma seleção. O que o treinamento entrega é você chegando com o inglês preparado pro que a banca costuma pedir.</p></details>
-    <details><summary>Como é o pagamento?</summary><p>Entrada de R$ 500 no Pix, que reserva seus horários, e o restante em 6 parcelas de R$ 484,44 no cartão. Se preferir quitar mais rápido, você escolhe menos parcelas. No total, a entrada mais as 6 parcelas somam R$ 3.406,64, já com a taxa do cartão; em menos parcelas o total fica menor.</p></details>
+    <details><summary>Como é o pagamento?</summary><p>Nos dois pacotes, a entrada de R$ 500 no Pix reserva seus horários. O restante vai no cartão: 6 parcelas de R$ 251,91 no pacote de 5 sessões (total de R$ 2.011,46) ou 6 parcelas de R$ 484,44 no pacote de 10 (total de R$ 3.406,64), já com a taxa do cartão.</p></details>
   </div>
 </section>
 
 <section class="dark">
   <div class="wrap">
     <h2 style="font-size:clamp(46px,9vw,84px)">Entre na sala já tendo<br><span class="gold">feito essa entrevista.</span></h2>
-    <p>Me chama no WhatsApp com a data da sua seleção. Eu te devolvo o calendário dos dez encontros.</p>
+    <p>Me chama no WhatsApp com a data da sua seleção. Eu te devolvo o calendário das suas sessões.</p>
     <div class="cta-row"><a class="btn btn-gold" href="https://wa.me/5551982089533?text=Quero%20minha%20vaga%20no%20Cleared%20for%20Astana.%20Minha%20sele%C3%A7%C3%A3o%20%C3%A9%20em%3A">Falar com o Peter no WhatsApp</a></div>
   </div>
 </section>
@@ -287,10 +313,10 @@ footer p{max-width:80ch}
   </div>
 </footer>
 <script>
-document.getElementById('copypix').addEventListener('click',function(){
-  var b=this,ok=function(){b.textContent='Chave copiada';setTimeout(function(){b.textContent='Copiar chave Pix'},1800)};
+document.querySelectorAll('.copypix').forEach(function(b){b.addEventListener('click',function(){
+  var ok=function(){b.textContent='Chave copiada';setTimeout(function(){b.textContent='Copiar chave Pix'},1800)};
   try{navigator.clipboard.writeText('51982089533').then(ok,function(){b.textContent='Copie: 51982089533'})}catch(e){b.textContent='Copie: 51982089533'}
-});
+});});
 </script>
 </body>
 </html>
